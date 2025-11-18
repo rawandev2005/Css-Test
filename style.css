@@ -1,0 +1,91 @@
+#search{
+    outline: none;
+    background-color: #014d97;
+    color: #fff;
+    border: 2px solid #014d97;
+    padding: 8px;
+    border-radius: 8px;
+    text-decoration: underline;
+    font-size: 17px;
+}
+
+#search::placeholder{
+    color: #fff;
+}
+
+header{
+    position: fixed;
+}
+
+header nav a{
+    color: #fff;
+    padding: 8px;
+    margin: 8px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 500;
+}
+.container,
+.products{
+    background: linear-gradient(to right,#db0030,#014d97);
+}
+
+.container h1{
+    font-size: 3em;
+    color: #fff;
+    text-shadow: 0 0 10px black;
+}
+
+.container p{
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    text-shadow: 0 0 10px black;
+}
+
+.card i.check{
+    color: greenyellow;
+    text-shadow: 0 0 2px #00000088;
+}
+
+.btnn{
+    background: linear-gradient(to right,#db0030,#014d97);
+    color: var(--sub-color);
+}
+
+.products .card img{
+    max-height: 300px;
+}
+
+.shoes{
+    width: 50%;
+    max-height: fit-content;
+    /* text-align: center; */
+    align-content: center;
+}
+
+.shoes img{
+    max-width: 300px;
+    max-height: 300px;
+}
+
+.shoes h2{
+    font-size: 2em;
+    color: #fff;
+    text-shadow: 0 0 2px #fff;
+}
+
+.shoes p{
+    text-shadow: 0 0 2px #fff;
+}
+
+.footer{
+    background-color: #292929;
+}
+
+.footer a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    display: block;
+}
